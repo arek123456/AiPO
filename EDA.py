@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import hashlib
 
 # 1. KONFIGURACJA
-DATASET_PATH = Path("POLLEN73S")
+DATASET_PATH = Path("data/POLLEN73S")
 EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
 
 # 2. WCZYTANIE OBRAZÓW
